@@ -2,7 +2,7 @@ Welcome to the project-kb wiki!
 
 ## Prospector
 
-- [Use Cases](prospector-use-cases)
+- ....
 
 
 ## KayBee
