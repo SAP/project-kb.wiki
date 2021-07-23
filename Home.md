@@ -3,7 +3,6 @@ Welcome to the project-kb wiki!
 ## Prospector
 
 - [Use Cases](prospector-use-cases)
-- [RESTful APIs](prospector-rest-api)
 
 
 ## KayBee
