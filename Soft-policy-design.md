@@ -1,1 +1,0 @@
-This page is used to draft a specification of the behaviour of a "soft" merge policy.
